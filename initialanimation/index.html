@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lachu's Portfolio - Loading...</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <!-- Initial dark screen -->
+    <div id="intro-screen" class="intro-screen">
+        <div class="intro-text">
+            <div class="icon-container">
+                <div class="icon-section">
+                    <div class="code-icon">
+                        <svg width="60" height="60" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M16 18L22 12L16 6M8 6L2 12L8 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <span class="icon-label">CODE</span>
+                </div>
+                <div class="merge-symbol">+</div>
+                <div class="icon-section">
+                    <div class="data-icon">
+                        <svg width="60" height="60" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M3 3V21H21V3H3Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M9 9H15M9 13H15M9 17H13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <span class="icon-label">DATA</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Split screen layout -->
+    <div id="split-container" class="split-container">
+        <!-- Left side - Terminal -->
+        <div class="left-panel">
+            <div class="terminal">
+                <div class="terminal-header">
+                    <div class="terminal-buttons">
+                        <span class="btn red"></span>
+                        <span class="btn yellow"></span>
+                        <span class="btn green"></span>
+                    </div>
+                    <div class="terminal-title">Terminal</div>
+                </div>
+                <div class="terminal-body">
+                    <div id="typing-container" class="typing-container">
+                        <!-- Typing content will be added here -->
+                    </div>
+                    <div class="cursor" id="cursor">_</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right side - Data Visualization -->
+        <div class="right-panel">
+            <div class="chart-container">
+                <div class="chart-header">
+                    <h3>Performance Analytics</h3>
+                </div>
+                <canvas id="dataChart" width="400" height="300"></canvas>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <span class="stat-value" id="stat1">0</span>
+                        <span class="stat-label">Projects</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value" id="stat2">0%</span>
+                        <span class="stat-label">Success Rate</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value" id="stat3">0</span>
+                        <span class="stat-label">Technologies</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Final screen -->
+    <div id="final-screen" class="final-screen">
+        <div class="portfolio-title">
+            <h1 id="portfolio-text" class="portfolio-text">LACHU'S PORTFOLIO</h1>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow">↓</div>
+            <span>Scroll to explore</span>
+        </div>
+    </div>
+
+    <!-- Particle background -->
+    <div id="particles-background" class="particles-background"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
